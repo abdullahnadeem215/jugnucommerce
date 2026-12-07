@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6e0">
+  <meta name="description" content="Smart Commerce visual system and accessible component reference.">
+  <title>Style guide — Smart Commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/components/button.css">
+  <link rel="stylesheet" href="/assets/css/components/input.css">
+  <link rel="stylesheet" href="/assets/css/components/card.css">
+  <link rel="stylesheet" href="/assets/css/components/feedback.css">
+  <link rel="stylesheet" href="/assets/css/components/data.css">
+  <link rel="stylesheet" href="/assets/css/pages/styleguide.css">
+</head>
+<body>
+  <a class="skip-link" href="#guide">Skip to style guide</a>
+  <header class="guide-header">
+    <a class="brand" href="/" aria-label="Smart Commerce home"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-spark"></use></svg></span><span>smart<span class="brand-light">commerce</span></span></a>
+    <a class="button button-outline" href="/">Back to storefront</a>
+  </header>
+  <main id="guide" class="guide-wrap">
+    <section class="guide-hero">
+      <span class="eyebrow">The visual system</span>
+      <h1>Warm finds.<br><em>Thoughtfully designed.</em></h1>
+      <p>A practical reference for Smart Commerce’s color, type, controls, and responsive surfaces.</p>
+    </section>
+
+    <section class="guide-section" aria-labelledby="tokens-title">
+      <div class="guide-heading"><span class="eyebrow">01 · Foundations</span><h2 id="tokens-title">Color &amp; contrast</h2></div>
+      <div class="swatch-grid">
+        <div class="swatch swatch-plum"><span>Plum</span><code>#6b0f6f</code></div>
+        <div class="swatch swatch-deep"><span>Deep plum</span><code>#4a0a4d</code></div>
+        <div class="swatch swatch-sun"><span>Sun</span><code>#ffc400</code></div>
+        <div class="swatch swatch-cream"><span>Cream</span><code>#fff6e0</code></div>
+        <div class="swatch swatch-charcoal"><span>Charcoal</span><code>#1e1e1e</code></div>
+        <div class="swatch swatch-chili"><span>Chili</span><code>#d62828</code></div>
+      </div>
+      <div class="contrast-list">
+        <p><strong>Plum on cream</strong><span>10.15:1 · WCAG AAA</span></p>
+        <p><strong>Charcoal on cream</strong><span>15.49:1 · WCAG AAA</span></p>
+        <p><strong>Deep plum on sun</strong><span>9.12:1 · WCAG AAA</span></p>
+        <p><strong>White on plum</strong><span>10.92:1 · WCAG AAA</span></p>
+      </div>
+      <p class="guide-note">Sun is an accent surface, not a text color on cream. All listed brand text pairs exceed the WCAG AA requirement.</p>
+    </section>
+
+    <section class="guide-section" aria-labelledby="type-title">
+      <div class="guide-heading"><span class="eyebrow">02 · Typography</span><h2 id="type-title">Poppins, with purpose</h2></div>
+      <div class="type-specimen">
+        <h1>Everyday discoveries</h1><h2>Make room for good things</h2><h3>Clear details, easy choices</h3>
+        <p>Body copy uses a comfortable 1.5 line-height and charcoal on cream. Labels and helper text stay legible and concise.</p>
+        <small>Small supporting text · 12px minimum for essential content</small>
+      </div>
+    </section>
+
+    <section class="guide-section" aria-labelledby="buttons-title">
+      <div class="guide-heading"><span class="eyebrow">03 · Controls</span><h2 id="buttons-title">Buttons</h2></div>
+      <div class="guide-row">
+        <button class="button button-primary" type="button">Primary action</button>
+        <button class="button button-accent" type="button">Accent action</button>
+        <button class="button button-outline" type="button">Secondary</button>
+        <button class="button button-ghost" type="button">Ghost</button>
+        <button class="button button-danger" type="button">Remove</button>
+        <button class="button button-primary" type="button" aria-busy="true">Loading</button>
+        <button class="button button-primary" type="button" disabled>Disabled</button>
+      </div>
+      <p class="guide-note">Hover and active states lift or press gently. Tab to any enabled button to inspect the visible focus ring.</p>
+    </section>
+
+    <section class="guide-section" aria-labelledby="forms-title">
+      <div class="guide-heading"><span class="eyebrow">04 · Forms</span><h2 id="forms-title">Inputs &amp; feedback</h2></div>
+      <div class="guide-form">
+        <label>Search products<input type="search" placeholder="Try a product or brand"></label>
+        <label>Email address<input type="email" placeholder="you@example.com"></label>
+        <label>Choose a category<select><option>All categories</option><option>Phones</option></select></label>
+        <label>Quantity<input type="number" min="1" value="1"></label>
+        <label class="guide-error-label">Email address with error<input type="email" aria-invalid="true" aria-describedby="guide-error" value="not-an-email"><span class="field-error" id="guide-error">Enter a valid email address.</span></label>
+        <label class="guide-full">Message<textarea rows="3" placeholder="A short message"></textarea></label>
+      </div>
+      <div class="guide-row guide-feedback">
+        <span class="status-pill status-delivered">Delivered</span>
+        <span class="status-pill status-shipped">Shipped</span>
+        <span class="status-pill status-packed">Packed</span>
+        <span class="status-pill status-cancelled">Cancelled</span>
+        <span class="filter-chip">Phones <button type="button" aria-label="Remove Phones filter">×</button></span>
+      </div>
+      <div class="inline-error" role="alert">We couldn’t load this section. Please try again.</div>
+    </section>
+
+    <section class="guide-section" aria-labelledby="cards-title">
+      <div class="guide-heading"><span class="eyebrow">05 · Surfaces</span><h2 id="cards-title">Cards &amp; loading</h2></div>
+      <div class="guide-card-grid">
+        <article class="product-card guide-product">
+          <a class="product-image" href="/products" aria-label="Example product image"><img src="/assets/img/product-placeholder.svg" alt="Example product" width="640" height="800"><span class="product-badge">In stock</span></a>
+          <div class="product-card-body"><span class="eyebrow">Everyday goods</span><a class="product-name" href="/products">A considered everyday find</a><div class="product-card-bottom"><strong>Rs 4,500</strong><span class="stock-in">In stock</span></div><button class="button button-small button-outline" type="button">Add to cart</button></div>
+        </article>
+        <article class="guide-info-card"><span class="value-prop-icon"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-shield"></use></svg></span><h3>Secure checkout</h3><p>Clear status, concise details, and a gentle shadow make information easy to scan.</p></article>
+        <div class="skeleton-card" aria-label="Loading example"><div class="skeleton skeleton-image"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+      </div>
+      <div class="detail-tabs guide-tabs" role="tablist" aria-label="Example tabs"><button class="detail-tab" type="button" role="tab" aria-selected="true">Description</button><button class="detail-tab" type="button" role="tab" aria-selected="false">Details</button><button class="detail-tab" type="button" role="tab" aria-selected="false">Reviews</button></div>
+    </section>
+
+    <section class="guide-section" aria-labelledby="motion-title">
+      <div class="guide-heading"><span class="eyebrow">06 · Interaction</span><h2 id="motion-title">Motion with restraint</h2></div>
+      <p>Controls respond in 150ms, surfaces in 250ms, and larger transitions in 400ms. Reduced-motion preferences turn animations and scrolling effects off.</p>
+      <div class="guide-callout"><span class="guide-spark">✦</span><span><strong>Jugnu</strong><small>Shopping help lives in the floating, sun-yellow button.</small></span><button class="button button-accent" type="button" aria-label="Jugnu widget example">Ask Jugnu</button></div>
+    </section>
+
+    <footer class="guide-footer"><a href="/">Return to Smart Commerce</a><span>Plum, sun, and a little breathing room.</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,93 @@
+@layer components {
+  .button {
+    min-height: 46px;
+    padding-inline: 1.25rem;
+    border-radius: var(--radius-full);
+    font-size: .84rem;
+    font-weight: 700;
+    transition: color var(--duration-fast) var(--ease-out), background var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
+  }
+
+  .button:hover:not(:disabled) {
+    transform: translateY(-2px);
+  }
+
+  .button:active:not(:disabled) {
+    transform: translateY(0) scale(.98);
+  }
+
+  .button-primary {
+    color: var(--white);
+    background: var(--plum);
+    box-shadow: 0 7px 18px rgb(107 15 111 / .2);
+  }
+
+  .button-primary:hover:not(:disabled) {
+    background: var(--deep-plum);
+    box-shadow: 0 10px 24px rgb(74 10 77 / .24);
+  }
+
+  .button-accent,
+  .button-light {
+    color: var(--deep-plum);
+    background: var(--sun);
+  }
+
+  .button-accent:hover:not(:disabled),
+  .button-light:hover:not(:disabled) {
+    background: #ffda4d;
+  }
+
+  .button-outline {
+    color: var(--deep-plum);
+    background: transparent;
+    border-color: var(--plum-300);
+  }
+
+  .button-outline:hover:not(:disabled) {
+    background: var(--plum-50);
+    border-color: var(--plum);
+  }
+
+  .button-ghost {
+    color: var(--plum);
+    background: transparent;
+  }
+
+  .button-danger {
+    color: var(--white);
+    background: var(--chili);
+  }
+
+  .button-small {
+    min-height: 40px;
+    border-radius: var(--radius-full);
+  }
+
+  .button:disabled,
+  .button[aria-busy="true"] {
+    box-shadow: none;
+    opacity: .58;
+    transform: none;
+  }
+
+  .button[aria-busy="true"]::before {
+    width: 1rem;
+    height: 1rem;
+    content: "";
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: button-spin .7s linear infinite;
+  }
+
+  @keyframes button-spin {
+    to { transform: rotate(360deg); }
+  }
+
+  @media (max-width: 760px) {
+    .button-small {
+      min-height: 44px;
+    }
+  }
+}

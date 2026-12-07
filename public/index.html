@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6e0">
+  <meta name="description" content="Thoughtful finds for everyday life. Shop phones, tech, home, fashion and more at Smart Commerce.">
+  <title>Smart Commerce — Find your everyday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components/button.css">
+  <link rel="stylesheet" href="/assets/css/components/input.css">
+  <link rel="stylesheet" href="/assets/css/components/card.css">
+  <link rel="stylesheet" href="/assets/css/components/feedback.css">
+  <link rel="stylesheet" href="/assets/css/components/data.css">
+  <link rel="stylesheet" href="/assets/css/pages/home.css">
+  <link rel="stylesheet" href="/assets/css/pages/store.css">
+  <link rel="stylesheet" href="/assets/css/jugnu.css">
+  <link rel="stylesheet" href="/assets/css/utilities.css">
+  <script type="module" src="/assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement-bar">
+    <p><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-spark"></use></svg> Thoughtful finds, fair prices, delivered with care</p>
+    <a href="/products">Explore the collection <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-arrow"></use></svg></a>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Open shop menu" aria-controls="category-nav" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-menu"></use></svg></button>
+      <a class="brand" href="/" aria-label="Smart Commerce home"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-spark"></use></svg></span><span>smart<span class="brand-light">commerce</span></span></a>
+      <form class="header-search" id="header-search" role="search">
+        <label class="sr-only" for="site-query">Search products</label>
+        <input id="site-query" name="q" placeholder="Search products, brands and more" autocomplete="off">
+        <button type="submit" class="search-submit" aria-label="Search"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-search"></use></svg></button>
+      </form>
+      <nav class="header-actions" aria-label="Main navigation">
+        <a href="/orders" data-nav="orders" aria-label="Your orders"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-orders"></use></svg><span>Orders</span></a>
+        <a href="/profile" data-nav="profile" aria-label="Your profile"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-user"></use></svg><span>Account</span></a>
+        <a class="cart-link" href="/cart" data-nav="cart" aria-label="Cart, 0 items"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-bag"></use></svg><span>Cart</span><span id="cart-count" class="cart-count" aria-live="polite">0</span></a>
+      </nav>
+    </div>
+    <nav class="category-nav" id="category-nav" aria-label="Shop categories"></nav>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <button id="jugnu-launcher" class="jugnu-launcher" type="button" aria-label="Ask Jugnu" aria-expanded="false" aria-controls="jugnu-panel">
+    <svg class="jugnu-mark" aria-hidden="true"><use href="/assets/img/icons.svg#icon-spark"></use></svg><span class="jugnu-tooltip">Ask Jugnu</span>
+  </button>
+  <section id="jugnu-panel" class="jugnu-panel" role="dialog" aria-modal="true" aria-labelledby="jugnu-title" aria-hidden="true">
+    <header class="jugnu-header">
+      <span class="jugnu-avatar" aria-hidden="true"><svg class="icon"><use href="/assets/img/icons.svg#icon-spark"></use></svg></span>
+      <span class="jugnu-title"><strong id="jugnu-title">Jugnu</strong><small><i></i> Shopping help, whenever you need it</small></span>
+      <button type="button" id="jugnu-clear" class="icon-button" aria-label="Clear chat" title="Clear chat"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-return"></use></svg></button>
+      <button type="button" id="jugnu-minimize" class="icon-button" aria-label="Close chat" title="Close chat"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-close"></use></svg></button>
+    </header>
+    <div class="jugnu-drag-handle" aria-hidden="true"><span></span></div>
+    <div id="jugnu-messages" class="jugnu-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+    <div class="jugnu-suggestions" id="jugnu-suggestions">
+      <button type="button">Track my last order</button>
+      <button type="button">Best phones under 30000</button>
+      <button type="button">Compare two products</button>
+    </div>
+    <form id="jugnu-form" class="jugnu-form">
+      <label class="sr-only" for="jugnu-input">Message Jugnu</label>
+      <textarea id="jugnu-input" maxlength="1200" rows="1" placeholder="Ask about products or orders…" aria-describedby="jugnu-hint" required></textarea>
+      <span class="jugnu-counter" id="jugnu-counter" aria-live="off">0/1200</span>
+      <button type="submit" aria-label="Send message" id="jugnu-send"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-arrow"></use></svg></button>
+    </form>
+    <p class="jugnu-hint" id="jugnu-hint">Only Jugnu helps with shopping · Enter to send · Shift + Enter for a new line</p>
+  </section>
+  <footer class="site-footer">
+    <div class="footer-inner footer-grid">
+      <div class="footer-brand-block">
+        <a class="brand footer-brand" href="/" aria-label="Smart Commerce home"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#icon-spark"></use></svg></span><span>smart<span class="brand-light">commerce</span></span></a>
+        <p>Good finds. Fair prices. Delivered with care.</p>
+        <span class="footer-note">Made for everyday life.</span>
+      </div>
+      <nav class="footer-column" aria-label="Shop links"><strong>Explore</strong><a href="/products">All products</a><a href="/category/phones">Phones</a><a href="/category/home">Home &amp; Kitchen</a></nav>
+      <nav class="footer-column" aria-label="Customer care"><strong>Customer care</strong><a href="/orders">Your orders</a><a href="/profile">Your account</a><a href="/cart">Shopping cart</a></nav>
+      <div class="footer-column footer-promise"><strong>A little more care</strong><span>Clear prices</span><span>Secure checkout</span><span>Helpful shopping support</span></div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Smart Commerce</span><span>Thoughtful shopping, made simple.</span></div>
+    </div>
+  </footer>
+</body>
+</html>

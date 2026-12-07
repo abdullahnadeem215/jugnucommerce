@@ -1,0 +1,243 @@
+@layer components {
+  .jugnu-launcher {
+    right: max(1.5rem, env(safe-area-inset-right));
+    bottom: max(1.5rem, env(safe-area-inset-bottom));
+    width: 60px;
+    height: 60px;
+    color: var(--deep-plum);
+    background: var(--sun);
+    border: 2px solid var(--white);
+    box-shadow: var(--shadow-glow), var(--shadow-lg);
+  }
+
+  .jugnu-launcher:hover {
+    box-shadow: var(--shadow-glow), 0 14px 28px rgb(74 10 77 / .24);
+  }
+
+  .jugnu-mark {
+    width: 1.7rem;
+    height: 1.7rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    animation: firefly-pulse 2.5s ease-in-out infinite;
+  }
+
+  .jugnu-tooltip {
+    color: var(--cream);
+    background: var(--deep-plum);
+    border-radius: var(--radius-full);
+  }
+
+  .jugnu-panel {
+    right: max(1.5rem, env(safe-area-inset-right));
+    bottom: calc(max(1.5rem, env(safe-area-inset-bottom)) + 74px);
+    border-color: var(--plum-200);
+    border-radius: var(--radius-3xl);
+    box-shadow: var(--shadow-lg);
+    transform-origin: bottom right;
+  }
+
+  .jugnu-drag-handle {
+    display: none;
+  }
+
+  .jugnu-header {
+    min-height: 76px;
+    padding-inline: 1rem;
+    background: linear-gradient(120deg, var(--deep-plum), var(--plum));
+  }
+
+  .jugnu-avatar {
+    color: var(--deep-plum);
+    background: var(--sun);
+    box-shadow: var(--shadow-glow);
+  }
+
+  .jugnu-avatar .icon {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+
+  .jugnu-title strong {
+    font-size: .95rem;
+  }
+
+  .jugnu-title small {
+    color: #f0dff0;
+    font-size: .65rem;
+  }
+
+  .jugnu-title small i {
+    background: #8fe2a1;
+  }
+
+  .jugnu-messages {
+    background:
+      radial-gradient(circle, rgb(107 15 111 / .055) 1px, transparent 1px) 0 0 / 20px 20px,
+      var(--cream);
+  }
+
+  .chat-bubble {
+    padding: .75rem .85rem;
+    color: var(--charcoal);
+    background: var(--white);
+    border-color: var(--neutral-200);
+    border-radius: .35rem 1rem 1rem 1rem;
+    box-shadow: var(--shadow-sm);
+    font-size: .78rem;
+  }
+
+  .chat-user .chat-bubble {
+    color: var(--white);
+    background: var(--plum);
+    border-color: var(--plum);
+    border-radius: 1rem .35rem 1rem 1rem;
+  }
+
+  .chat-spark {
+    color: var(--deep-plum);
+    background: var(--sun);
+  }
+
+  .chat-bubble a {
+    color: var(--plum);
+  }
+
+  .chat-user .chat-bubble a {
+    color: var(--sun);
+  }
+
+  .chat-product {
+    border-color: var(--neutral-200);
+    border-radius: var(--radius-md);
+  }
+
+  .chat-product-actions button {
+    min-height: 36px;
+    color: var(--deep-plum);
+    background: var(--sun-soft);
+    border-radius: var(--radius-full);
+  }
+
+  .chat-product-actions button:last-child {
+    color: var(--white);
+    background: var(--plum);
+  }
+
+  .jugnu-suggestions {
+    gap: .45rem;
+    background: var(--white);
+  }
+
+  .jugnu-suggestions button {
+    min-height: 38px;
+    padding: .5rem .75rem;
+    color: var(--deep-plum);
+    background: var(--sun-soft);
+    border-color: #f1d978;
+    border-radius: var(--radius-full);
+    font-size: .68rem;
+  }
+
+  .jugnu-suggestions button:hover {
+    background: var(--sun);
+  }
+
+  .jugnu-form {
+    min-height: 54px;
+    background: var(--neutral-50);
+    border-color: var(--neutral-200);
+    border-radius: var(--radius-full);
+  }
+
+  .jugnu-form textarea {
+    font-size: .78rem;
+  }
+
+  .jugnu-form textarea::placeholder {
+    color: var(--neutral-500);
+  }
+
+  .jugnu-form button {
+    width: 40px;
+    height: 40px;
+    color: var(--deep-plum);
+    background: var(--sun);
+    border-radius: 50%;
+  }
+
+  .jugnu-form button:hover:not(:disabled) {
+    background: #ffda4d;
+  }
+
+  .jugnu-form button .icon {
+    transform: rotate(-45deg);
+  }
+
+  .jugnu-counter {
+    color: var(--neutral-500);
+    font-size: .62rem;
+    white-space: nowrap;
+  }
+
+  .jugnu-hint {
+    color: var(--neutral-500);
+    font-size: .62rem;
+  }
+
+  .chat-retry {
+    min-height: 36px;
+    padding: .45rem .8rem;
+    color: var(--deep-plum);
+    background: var(--sun-soft);
+    border-radius: var(--radius-full);
+  }
+
+  @media (max-width: 760px) {
+    .jugnu-launcher {
+      right: max(1rem, env(safe-area-inset-right));
+      bottom: max(1rem, env(safe-area-inset-bottom));
+      width: 58px;
+      height: 58px;
+    }
+
+    .jugnu-panel {
+      right: 0;
+      bottom: 0;
+      width: 100vw;
+      height: 100dvh;
+      height: 100svh;
+      max-height: 100svh;
+      border: 0;
+      border-radius: 0;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .jugnu-header {
+      padding-top: max(.8rem, env(safe-area-inset-top));
+    }
+
+    .jugnu-panel {
+      transform-origin: bottom center;
+    }
+
+    .jugnu-drag-handle {
+      min-height: 20px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      background: var(--deep-plum);
+      touch-action: none;
+    }
+
+    .jugnu-drag-handle span {
+      width: 38px;
+      height: 4px;
+      background: rgb(255 246 224 / .55);
+      border-radius: var(--radius-full);
+    }
+  }
+}

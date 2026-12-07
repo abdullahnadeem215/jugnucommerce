@@ -1,0 +1,60 @@
+@layer components {
+  .empty-state,
+  .error-state {
+    background: var(--white);
+    border: 1px solid var(--neutral-200);
+    border-radius: var(--radius-3xl);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .empty-icon,
+  .confirmation-check {
+    color: var(--deep-plum);
+    background: var(--sun-soft);
+  }
+
+  .error-state {
+    border-color: #f2c9c6;
+  }
+
+  .toast-region {
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+
+  .toast {
+    padding: .9rem 1.1rem;
+    color: var(--white);
+    background: var(--deep-plum);
+    border: 1px solid rgb(255 255 255 / .15);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    font-size: .82rem;
+  }
+
+  .toast-error {
+    background: #8e201c;
+  }
+
+  .skeleton {
+    background: linear-gradient(100deg, #f1e7d5 25%, #fffaf0 45%, #f1e7d5 65%);
+  }
+
+  .skeleton-card {
+    border-radius: var(--radius-2xl);
+  }
+
+  .inline-error {
+    padding: .85rem 1rem;
+    color: #8e201c;
+    background: #fff0ef;
+    border: 1px solid #f1c5c1;
+    border-radius: var(--radius-md);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .skeleton {
+      animation-duration: 1.8s;
+    }
+  }
+}

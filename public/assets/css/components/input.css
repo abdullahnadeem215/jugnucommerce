@@ -1,0 +1,85 @@
+@layer components {
+  input,
+  select,
+  textarea {
+    accent-color: var(--plum);
+  }
+
+  .header-search input:focus-visible,
+  .jugnu-form textarea:focus-visible {
+    outline: 0;
+    box-shadow: none;
+  }
+
+  .header-search:focus-within,
+  .jugnu-form:focus-within {
+    outline: 3px solid var(--sun);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px var(--deep-plum);
+  }
+
+  .form-card label,
+  .auth-card label,
+  .filter-panel label {
+    color: var(--neutral-700);
+    font-size: .78rem;
+    font-weight: 600;
+  }
+
+  .form-card input,
+  .form-card select,
+  .form-card textarea,
+  .auth-card input,
+  .filter-panel select,
+  .filter-panel input {
+    min-height: 46px;
+    padding: .7rem .85rem;
+    color: var(--charcoal);
+    background: var(--white);
+    border: 1px solid var(--neutral-300);
+    border-radius: var(--radius-md);
+    font-size: .88rem;
+    transition: border-color var(--duration-fast), box-shadow var(--duration-fast);
+  }
+
+  .form-card input:hover,
+  .form-card select:hover,
+  .form-card textarea:hover,
+  .auth-card input:hover,
+  .filter-panel select:hover,
+  .filter-panel input:hover {
+    border-color: var(--plum-400);
+  }
+
+  input[aria-invalid="true"],
+  select[aria-invalid="true"],
+  textarea[aria-invalid="true"] {
+    border-color: var(--danger);
+    box-shadow: 0 0 0 3px rgb(214 40 40 / .12);
+  }
+
+  .field-help {
+    color: var(--neutral-500);
+    font-size: .72rem;
+  }
+
+  .field-error {
+    color: var(--danger);
+    font-size: .75rem;
+  }
+
+  .payment-choice {
+    background: var(--neutral-50);
+    border-color: var(--neutral-200);
+  }
+
+  .payment-choice:has(input:checked) {
+    background: var(--sun-soft);
+    border-color: var(--plum);
+    box-shadow: 0 0 0 2px rgb(107 15 111 / .1);
+  }
+
+  .payment-choice input {
+    accent-color: var(--plum);
+  }
+}
