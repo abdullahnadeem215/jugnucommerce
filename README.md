@@ -1,6 +1,8 @@
-# Smart Commerce
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532d,50:16a34a,100:22c55e&height=240&section=header&text=Smart%20Commerce&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=PHP%20Storefront%20%7C%20PostgreSQL%20%7C%20Vanilla%20JavaScript&descAlignY=60&descSize=16&descColor=d1fae5&animation=fadeIn" alt="Smart Commerce - PHP storefront, PostgreSQL, and Vanilla JavaScript" />
+</div>
 
-A mobile-first PHP 8.2+ and vanilla JavaScript storefront backed by PostgreSQL. Jugnu is the only shopping-assistant element visible on the store pages. The local demo works without model credentials and uses a database-backed shopping fallback.
+<p align="center">A mobile-first storefront with a database-backed shopping assistant.</p>
 
 ## What is included
 
